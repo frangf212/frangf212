@@ -1,7 +1,7 @@
 # Hola, soy Francisco 👋
 Desarrolladora web junior en Ciudad Real.
 
-## Stack
+## Tecnologías
 Java · Spring Boot · Angular · MySQL · Docker · Git · PHP · Python
 
 ## Proyectos destacados
